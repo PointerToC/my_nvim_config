@@ -28,6 +28,11 @@ return {
     opts = {},
   },
 
+  { "catppuccin/nvim",
+    name = "catppuccin",
+    priority = 1000
+  },
+
 -- comment.nvim
   {
     'numToStr/Comment.nvim',
@@ -48,18 +53,18 @@ return {
     "voldikss/vim-floaterm",
   },
 
--- lualine
-  {
-    'nvim-lualine/lualine.nvim',
-    dependencies = { 'nvim-tree/nvim-web-devicons' },
-    confi = function()
-      require('lualine').setup {
-        options = {
-          theme = 'auto',
-        }
-      }
-    end,
-  },
+-- -- lualine
+--   {
+--     'nvim-lualine/lualine.nvim',
+--     dependencies = { 'nvim-tree/nvim-web-devicons' },
+--     confi = function()
+--       require('lualine').setup {
+--         options = {
+--           theme = 'auto',
+--         }
+--       }
+--     end,
+--   },
 
 -- nvim-tree
   {
@@ -74,7 +79,7 @@ return {
         sync_root_with_cwd = true,
         respect_buf_cwd = true,
         filters = {
-          dotfiles = true,
+          dotfiles = false,
         },
         view = {
           number = true,

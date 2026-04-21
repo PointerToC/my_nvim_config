@@ -1,12 +1,17 @@
-require("config.lazy")
-require("lazy").setup("plugins")
+require('pack')
 require('basic')
 require("keybindings")
 
-require("plugins_config.dashboard")
-require("plugins_config.cmp")
-require("plugins_config.comment")
-require("plugins_config.lualine")
-require("plugins_config.barbar")
-
 require("lsp.setup")
+
+require("plugins.dashboard")
+require("plugins.cmp")
+require("plugins.comment")
+require("plugins.lualine")
+require("plugins.barbar")
+require("plugins.nvim_tree")
+require("plugins.nvim_tree")
+require("plugins.nvim_treesitter")
+require("plugins.project")
+require("plugins.tele_hierarchy")
+

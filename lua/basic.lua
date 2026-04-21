@@ -8,19 +8,19 @@ vim.o.sidescrolloff = 8
 vim.wo.number = true
 vim.wo.relativenumber = true
 -- 高亮所在行
-vim.wo.cursorline = false
+vim.wo.cursorline = true
 -- 显示左侧图标指示列
 vim.wo.signcolumn = "yes"
 -- 右侧参考线，超过表示代码太长了，考虑换行
 -- vim.wo.colorcolumn = "80"
 -- 缩进2个空格等于一个Tab
-vim.o.tabstop = 2
-vim.bo.tabstop = 2
-vim.o.softtabstop = 2
+vim.o.tabstop = 4
+vim.bo.tabstop = 4
+vim.o.softtabstop = 4
 vim.o.shiftround = true
 -- >> << 时移动长度
-vim.o.shiftwidth = 2
-vim.bo.shiftwidth = 2
+vim.o.shiftwidth = 4
+vim.bo.shiftwidth = 4
 -- 空格替代tab
 vim.o.expandtab = true
 vim.bo.expandtab = true
@@ -87,4 +87,5 @@ vim.api.nvim_set_var('log_level', 'debug') -- 设置日志级别为 'debug'
 vim.api.nvim_set_var('log_file', '/home/hxz/.local/share/nvim/log/nvim.log') -- 设置日志文件路径
 
 -- colorscheme
-vim.cmd('colorscheme  tokyonight-night')
+-- vim.cmd('colorscheme  tokyonight-night')
+-- vim.cmd('colorscheme  catppuccin-latte')

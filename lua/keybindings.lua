@@ -51,5 +51,8 @@ map("n","<A-p>",":Telescope live_grep<CR>",opt)
 -- upper word
 map('n', '<leader>k', 'gUiw',opt)
 
+map("n", "<leader>si", "<cmd>Telescope hierarchy incoming_calls<cr>", {desc = "LSP: [S]earch [I]ncoming Calls"})
+map("n", "<leader>so", "<cmd>Telescope hierarchy outgoing_calls<cr>", {desc = "LSP: [S]earch [O]utgoing Calls"})
+
 vim.keymap.set("n", "<space>e", vim.diagnostic.open_float, opt)
 vim.keymap.set("n", "<space>q", vim.diagnostic.setloclist, opt)
