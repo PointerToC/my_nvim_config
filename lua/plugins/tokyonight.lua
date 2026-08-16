@@ -6,7 +6,7 @@ if not status then
 end
 
 tokyonight.setup({
-    style = 'day',
+    style = 'moon',
 })
 
 tokyonight.load()

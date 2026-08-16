@@ -1,5 +1,4 @@
 vim.pack.add({
-  { src = 'https://github.com/folke/tokyonight.nvim'},
   { src = 'https://github.com/romgrk/barbar.nvim'},
   { src = 'https://github.com/numToStr/Comment.nvim'},
   { src = 'https://github.com/nvimdev/dashboard-nvim'},
@@ -20,4 +19,6 @@ vim.pack.add({
   { src = 'https://github.com/hrsh7th/cmp-buffer' },
   { src = 'https://github.com/hrsh7th/cmp-path' },
   { src = 'https://github.com/hrsh7th/cmp-cmdline' },
+
+  { src = 'https://github.com/folke/tokyonight.nvim'},
 })

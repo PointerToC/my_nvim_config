@@ -27,7 +27,7 @@ vim.lsp.config['luals'] = {
 }
 
 vim.lsp.config['clangd'] = {
-  cmd = {'clangd'},
+  cmd = {"clangd", "--background-index"},
   filtypes = {'cpp', 'c', 'h', 'cc', 'cxx'},
   root_markers = { 'compile_commands.json', '.git'},
   capabilities = capabilities,
