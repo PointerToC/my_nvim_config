@@ -53,6 +53,7 @@ map('n', '<leader>k', 'gUiw',opt)
 
 map("n", "<leader>si", "<cmd>Telescope hierarchy incoming_calls<cr>", {desc = "LSP: [S]earch [I]ncoming Calls"})
 map("n", "<leader>so", "<cmd>Telescope hierarchy outgoing_calls<cr>", {desc = "LSP: [S]earch [O]utgoing Calls"})
+map("n", "<leader>sr", "<cmd>Telescope lsp_references<cr>", {desc = "LSP: Search lsp_references"})
 
 vim.keymap.set("n", "<space>e", vim.diagnostic.open_float, opt)
 vim.keymap.set("n", "<space>q", vim.diagnostic.setloclist, opt)
